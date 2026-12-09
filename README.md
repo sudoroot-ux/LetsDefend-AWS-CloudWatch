@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Legacy source repository.** The maintained report now lives in the consolidated [LetsDefend portfolio — AWS CloudWatch](https://github.com/sudoroot-ux/LetsDefend/tree/main/labs/cloud-security/aws-cloudwatch). Original files and Git history are retained here for provenance.
+
 # AWS CloudWatch
 
 > **Portfolio consolidation:** The maintained technical analysis is now available in the [Blue Team Portfolio](https://github.com/sudoroot-ux/blue-team-portfolio/tree/main/cloud-security/aws-cloudwatch). This repository preserves the original illustrated report and its history.
